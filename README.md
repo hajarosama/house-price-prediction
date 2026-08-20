@@ -127,11 +127,10 @@ This project was built as a student learning exercise.
 ## Screenshots
 
 ### Prediction Form
-![Form](docs/screenshots/form.png)
+![Form 1](docs/screenshots/form.png)
+
+![Form 2](docs/screenshots/form2.png)
 
 ### Prediction Result
 ![Result](docs/screenshots/result.png)
-
-### API Docs (Swagger UI)
-![API Docs](docs/screenshots/api-docs.png)
 
