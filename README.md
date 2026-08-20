@@ -123,3 +123,15 @@ pytest
 ## License
 
 This project was built as a student learning exercise.
+
+## Screenshots
+
+### Prediction Form
+![Form](docs/screenshots/form.png)
+
+### Prediction Result
+![Result](docs/screenshots/result.png)
+
+### API Docs (Swagger UI)
+![API Docs](docs/screenshots/api-docs.png)
+
